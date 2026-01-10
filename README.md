@@ -23,4 +23,4 @@ I build tools and services that simplify processes, automate workflows, and solv
 - Understanding how things work on a lower level  
 
 **Tech stack**  
-Python, FastAPI, C/C++, SQL, Postgres, Docker, Linux, TypeScript, Three.js/WebGL.
+Python, Java/Kotlin, FastAPI, C/C++, SQL, Postgres, Docker, Linux, TypeScript, Three.js/WebGL.
